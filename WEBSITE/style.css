@@ -1,0 +1,272 @@
+:root{
+    --text-color: rgb(71, 29, 176);
+    --bg-color: #7f9ae6;
+}
+
+*{
+    padding: 1px;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+  background-image: url("IMAGE/milad-fakurian-i1dQknZA5YI-unsplash.jpg");
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  
+  
+}
+
+.about-img{ background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  min-height: 10px;
+  width: 100vw;
+
+}
+/*--main navbar--*/
+header{
+    color: var(--text-color)
+}
+.navbar{
+    
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px;
+    transition-duration: all 0.3ms ease;
+    background-color:0;
+   width: 100vw;
+  
+}
+.logo{
+    width: 70px;
+    border-radius: 50px;
+    background-color: bisque;
+
+}
+.navbar .nav-menu{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+   list-style: none;
+   margin: 0 50px; 
+}
+.navbar .nav-menu a{
+padding: 10px 18px;
+color: black;
+ transition-duration: all 0.3ms ease;
+ border-radius: 50px;
+ transition: all 0.3s;
+
+}
+a{
+    text-decoration: none;
+    color: var(--text-color);
+    transition: all 0.3s ease;
+    
+}
+.navbar .nav-menu a:hover{
+    
+    background-color: rgb(231, 60, 60);
+    color: #fff;
+}
+
+
+ 
+
+
+   
+/*hamburger button*/
+.hamburger{
+    position: fixed;
+    top: 25px;
+   right: 20px;
+    z-index: 10px;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+    background: none;
+    border: none;
+    transition-duration: all 0.3ms ease;
+}
+.hamburger-top,
+.hamburger-middle,
+.hamburger-buttom {
+    position: absolute;
+    width: 20px;
+    height: 2px;
+    top: 0;
+    left: 0;
+    background: #fff;
+}
+.hamburger-middle{
+    transform: translateY(5px);
+}
+.hamburger-buttom{
+    transform: translateY(10px);
+}
+
+
+/*move hamburger to X when open*/
+.open{
+    transform: rotate(90deg);
+
+}
+.open .hamburger-top{
+    transform: rotate(45deg) translateY(6PX) translateX(6PX);
+}
+.open .hamburger-middle{
+    display: none;
+}
+.open .hamburger-buttom{
+     transform: rotate(-45deg) translateY(6PX) translateX(-6PX);
+}
+
+
+.mobile-main-menu{
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 200px;
+    height: 100%;
+    background-color: rgb(128, 10, 10);
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transform: translateX(100%);
+    transition: translate 0.6s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.show-menu{
+    transform: translateX(0);
+}
+.mobile-main-menu ul{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: end;
+    padding: 50px;
+    width: 100%;
+}
+
+.mobile-main-menu ul li{
+    margin-bottom: 20px;
+    font-size: 18px;
+    text-transform: uppercase;
+    border-bottom: 1px #1f0505 dotted;
+    width: 100%;
+    text-align: right;
+    padding-bottom: 8px;
+}
+
+.mobile-main-menu ul li a{
+    transition-duration: all 0.6s;
+    color: #fff;
+}
+.mobile-main-menu ul li a:hover{
+    color: #2a067f;
+}
+
+/*entry point*/
+.login-section{
+    background-color:0;
+    border: 0;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    margin-top: 20px;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 4px 7px 6px 3px;
+}
+h2{
+   font-size: 50px;
+  font-weight: 10px;
+   text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+label{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    padding: 10px;
+}
+input{
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+.inputs-log{
+    
+    text-align: center;
+}
+
+.about-us-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+.about-us{float: left;
+    max-width: 65%;
+   
+
+    
+
+}
+.role{
+    float: right;
+    max-width: 40%;
+    max-height: 50%;
+}
+
+/*--home page--*/
+
+.home-h1, .product-h{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    background-color: rgb(88, 81, 73);
+    border-radius: 10px;
+    padding: 10px;
+   
+}
+
+
+.grip-items{
+    display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+   justify-content: center;
+   gap: 1em;
+   /* grid-auto-rows: 300px ;
+    grid-auto-flow: column;
+    gap: 1rem;*/
+    
+    
+}
+.product{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.product p{
+    font-weight: 600;
+}
+.product img{
+    height: auto;
+    border-radius: 10px;
+}
+
+footer{
+    padding: 10px;
+    border: 1px;
+    background-color: rgb(245, 86, 28);
+    border-radius: 10px;
+    text-align: center;
+   margin-top: 20px;
+}
